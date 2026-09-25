@@ -2,7 +2,8 @@ Find the product decisions a request leaves open, before your coding agent build
 
 **The repo gets the decision. Pathmode keeps the evidence and judgment behind it.** A change's
 reason lives in an `intent.md` your repository owns, in the open [IntentSpec](https://intentspec.org)
-format, and a deterministic preflight checks it before an agent builds from it. No account needed.
+format, and a deterministic preflight tells you and your agent whether it is ready to build from.
+No account needed.
 
 ### Start here
 
